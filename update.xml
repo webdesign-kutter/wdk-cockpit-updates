@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+    <update>
+        <name>WDK Cockpit</name>
+        <description>Cockpit fuer Editoren und Autoren</description>
+        <element>pkg_wdk_cockpit</element>
+        <type>package</type>
+        <version>2.0.0</version>
+        <client>site</client>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <infourl title="WDK Cockpit">https://github.com/webdesign-kutter/wdk-cockpit-updates</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/webdesign-kutter/wdk-cockpit-updates/main/pkg_wdk_cockpit_2.0.0.zip</downloadurl>
+        </downloads>
+        <sha256>65bd9a04446060c2c9e9dbfcd5364b31e6dcf3bb1095bf25e86ad209de3f59c2</sha256>
+        <maintainer>Webdesign Kutter</maintainer>
+        <targetplatform name="joomla" version="6.*"/>
+        <php_minimum>8.3</php_minimum>
+    </update>
+</updates>
