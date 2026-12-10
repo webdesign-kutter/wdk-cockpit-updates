@@ -5,16 +5,16 @@
         <description>Cockpit fuer Editoren und Autoren</description>
         <element>pkg_wdk_cockpit</element>
         <type>package</type>
-        <version>2.49.2</version>
+        <version>2.49.3</version>
         <client>site</client>
         <tags>
             <tag>stable</tag>
         </tags>
         <infourl title="WDK Cockpit">https://github.com/webdesign-kutter/wdk-cockpit-updates</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/webdesign-kutter/wdk-cockpit-updates/main/pkg_wdk_cockpit_2.49.2.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://raw.githubusercontent.com/webdesign-kutter/wdk-cockpit-updates/main/pkg_wdk_cockpit_2.49.3.zip</downloadurl>
         </downloads>
-        <sha256>48701a34426f14d81e805b142fcfdc154b826dc7405af48cf4bd48ab65d425fa</sha256>
+        <sha256>0c047852736e444cd4eb639c25d24bc818d3d682173ff5d176fdaf0d4aaeeb32</sha256>
         <maintainer>Webdesign Kutter</maintainer>
         <targetplatform name="joomla" version="6.*"/>
         <php_minimum>8.3</php_minimum>
